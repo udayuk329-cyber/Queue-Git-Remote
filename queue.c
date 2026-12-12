@@ -1,3 +1,5 @@
+#include<stadio.h>
+#include<stdlib.h>
 enqueue()
 {
 }
